@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: organbridge-backend
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: DATABASE
+        value: mongodb+srv://ridakhuraishi_db_user:UnJYPOICLMXkg7lh@cluster0.j1g2utv.mongodb.net/OrganEaserites=true&w=majority&appName=Cluster0
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 8000 

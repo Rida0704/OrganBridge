@@ -1,0 +1,20 @@
+{
+  "name": "organbridge",
+  "version": "1.0.0",
+  "description": "Organ transplantation marketplace",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "build": "cd client && npm install && npm run build",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm start",
+    "client": "cd client && npm start",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install"
+  },
+  "keywords": ["organ", "transplantation", "marketplace"],
+  "author": "Rida Khuraishi",
+  "license": "MIT",
+  "dependencies": {
+    "concurrently": "^7.6.0"
+  }
+} 
